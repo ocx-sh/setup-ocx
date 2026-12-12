@@ -108312,7 +108312,7 @@ async function run() {
     addPath(binDir);
     exportVariable("OCX_NO_UPDATE_CHECK", "1");
     if (isDebug()) {
-      exportVariable("OCX_LOG", "debug");
+      exportVariable("OCX_LOG_LEVEL", "debug");
     }
     setOutput("version", installedVersion);
     setOutput("ocx-path", binDir);

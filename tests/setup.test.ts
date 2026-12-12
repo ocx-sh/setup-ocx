@@ -203,11 +203,11 @@ describe("setup", () => {
     );
   });
 
-  test("exports OCX_LOG=debug when debug mode is enabled", async () => {
+  test("exports OCX_LOG_LEVEL=debug when debug mode is enabled", async () => {
     inputState.inputs = { version: "latest", "github-token": "", libc: "" };
     inputState.debug = true;
     await run();
-    expect(coreMocks.exportVariable).toHaveBeenCalledWith("OCX_LOG", "debug");
+    expect(coreMocks.exportVariable).toHaveBeenCalledWith("OCX_LOG_LEVEL", "debug");
   });
 
   test("uses overlay restore when @actions/cache is available (no isFeatureAvailable warn)", async () => {

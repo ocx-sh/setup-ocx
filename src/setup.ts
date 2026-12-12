@@ -46,7 +46,7 @@ export async function run(): Promise<void> {
     core.exportVariable("OCX_NO_UPDATE_CHECK", "1");
 
     if (core.isDebug()) {
-      core.exportVariable("OCX_LOG", "debug");
+      core.exportVariable("OCX_LOG_LEVEL", "debug");
     }
 
     core.setOutput("version", installedVersion);
