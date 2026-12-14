@@ -29,7 +29,7 @@
 - Tool versions in `ocx.toml` (`bun:1`, `nodejs:24`, `go-task:3`, `git-cliff:2`).
 - Local: `direnv allow` → `.envrc` puts `bun` + `node` on `PATH`.
 - CI: `ocx-sh/setup-ocx` (this action, dogfooded) activates same toolchain.
-- Tasks call binaries directly — no `ocx exec` / `ocx run` wrapper.
+- Tasks call binaries directly — no `ocx exec` wrapper.
 
 ## Other tooling
 

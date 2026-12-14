@@ -10,7 +10,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Tool versions live in `ocx.toml`. Locally, `direnv allow` puts `bun` + `node` on
 `PATH` via `.envrc`. In CI, `ocx-sh/setup-ocx` activates the same toolchain. Tasks
-invoke `bun` / `node` directly — no `ocx exec` / `ocx run` wrapper.
+invoke `bun` / `node` directly — no `ocx exec` wrapper.
 
 ```bash
 task build          # Bundle with esbuild → dist/setup + dist/save-cache

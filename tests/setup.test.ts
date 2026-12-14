@@ -208,6 +208,7 @@ describe("setup", () => {
     inputState.debug = true;
     await run();
     expect(coreMocks.exportVariable).toHaveBeenCalledWith("OCX_LOG_LEVEL", "debug");
+    expect(coreMocks.exportVariable).not.toHaveBeenCalledWith("OCX_LOG", expect.anything());
   });
 
   test("uses overlay restore when @actions/cache is available (no isFeatureAvailable warn)", async () => {
