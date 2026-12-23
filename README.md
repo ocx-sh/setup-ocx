@@ -76,7 +76,7 @@ steps:
   - uses: ocx-sh/setup-ocx@v1
     with:
       project: "" # explicit opt-out — only the ocx binary is installed
-  - run: ocx package exec nodejs:24 -- node --version
+  - run: ocx package exec ocx.sh/nodejs/node:24 -- node --version
 ```
 
 **Pin OCX version and restrict to a group:**
@@ -85,7 +85,7 @@ steps:
 steps:
   - uses: ocx-sh/setup-ocx@v1
     with:
-      version: "0.3.1"
+      version: "0.6.8"
       groups: ci
 ```
 
