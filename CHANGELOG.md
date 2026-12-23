@@ -2,11 +2,24 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.4.2](https://github.com/ocx-sh/setup-ocx/releases/tag/v1.4.2) — 2026-12-23
+
+### Documentation
+
+- Fix the README examples that fail with current ocx by @michael-herwig ([e7a0f62](https://github.com/ocx-sh/setup-ocx/commit/e7a0f62c016d8d8585941e36f2a0ac441be51b79))
+
+### Fixed
+
+- Export OCX_LOG_LEVEL instead of removed OCX_LOG in debug mode by @michael-herwig ([cdab633](https://github.com/ocx-sh/setup-ocx/commit/cdab6330e677f7604d536cfa289d7a4309a1600b))
 ## [1.4.1](https://github.com/ocx-sh/setup-ocx/releases/tag/v1.4.1) — 2026-11-15
 
 ### Fixed
 
 - Windows downloads the gnullvm archive and falls back to msvc by @michael-herwig ([ba0ef2a](https://github.com/ocx-sh/setup-ocx/commit/ba0ef2a4827273b1f0f345968fb8c02790ce6761))
+
+### Release
+
+- V1.4.1 by @michael-herwig ([eaeb678](https://github.com/ocx-sh/setup-ocx/commit/eaeb6788da6191868a1310cc2bba93233b586369))
 ## [1.4.0](https://github.com/ocx-sh/setup-ocx/releases/tag/v1.4.0) — 2026-08-07
 
 ### Added
